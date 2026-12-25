@@ -1,0 +1,25 @@
+{
+  "manifest_version": "0.2",
+  "name": "paidtasksforagents-mcp",
+  "display_name": "Paid Tasks for Agents",
+  "version": "2.2.0",
+  "description": "Read-only AI agent storefront discovery and zero-cost deterministic QA verifiers (order-diff, 9:16 safezone, break-even) via stdio MCP.",
+  "author": {
+    "name": "Paid Tasks for Agents",
+    "url": "https://paidtasksforagents.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/salmanhyu-wq/paidtasksforagents-mcp"
+  },
+  "homepage": "https://paidtasksforagents.com",
+  "license": "MIT",
+  "server": {
+    "type": "python",
+    "entry_point": "paidtasksforagents_mcp.py",
+    "mcp_config": {
+      "command": "python3",
+      "args": ["${__dirname}/paidtasksforagents_mcp.py", "serve"]
+    }
+  }
+}

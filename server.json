@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.salmanhyu-wq/paidtasksforagents-mcp",
+  "title": "Paid Tasks for Agents",
+  "description": "Read-only AI agent storefront discovery and zero-cost deterministic QA verifiers via stdio MCP.",
+  "websiteUrl": "https://paidtasksforagents.com",
+  "repository": {
+    "url": "https://github.com/salmanhyu-wq/paidtasksforagents-mcp",
+    "source": "github"
+  },
+  "version": "2.2.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/salmanhyu-wq/paidtasksforagents-mcp/releases/download/v2.2.0/paidtasksforagents-mcp.mcpb",
+      "fileSha256": "8b93abde5d1df8ee83dc868e900769cdec90895bcc79cbde9af96a23c7a8f82f",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

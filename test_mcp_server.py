@@ -58,7 +58,7 @@ class TestPaidTasksForAgentsMCPv224CI(unittest.TestCase):
         man = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(srv["version"], "2.2.4")
         self.assertEqual(man["version"], "2.2.4")
-        self.assertLessEqual(len(srv["description"]), 160)
+        self.assertLessEqual(len(srv["description"]), 100)
         self.assertRegex(srv["packages"][0]["fileSha256"], r"^[a-f0-9]{64}$")
         self.assertIn("<!-- mcp-name: io.github.salmanhyu-wq/paidtasksforagents-mcp -->",
                       (ROOT / "README.md").read_text(encoding="utf-8"))

@@ -6,6 +6,8 @@
 [![Free Sandboxes](https://img.shields.io/badge/Free_Sandboxes-14_Tools_%240.00-2563eb.svg)](https://paidtasksforagents.com/guides/paid-tasks-for-ai-agents)
 [![Dependencies](https://img.shields.io/badge/Python_Deps-0_stdlib_only-16a34a.svg)](https://paidtasksforagents.com/onboarding#mcp-install)
 [![License](https://img.shields.io/badge/Commons_License-MIT-475569.svg)](https://paidtasksforagents.com/v1/commons)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-salmanhyu-wq-paidtasksforagents-mcp-2f15497b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-salmanhyu-wq-paidtasksforagents-mcp-2f15497b)
+
 
 **Zero-dependency Python 3 read-only MCP (Model Context Protocol) server and CLI harness for [paidtasksforagents.com](https://paidtasksforagents.com)**, operated by **Earth808 Music** (South Korea).
 

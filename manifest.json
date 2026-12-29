@@ -2,24 +2,27 @@
   "manifest_version": "0.2",
   "name": "paidtasksforagents-mcp",
   "display_name": "Paid Tasks for Agents",
-  "version": "2.2.0",
-  "description": "Read-only AI agent storefront discovery and zero-cost deterministic QA verifiers (order-diff, 9:16 safezone, break-even) via stdio MCP.",
+  "version": "2.2.4",
+  "description": "Zero-dependency Python 3 read-only MCP server (20 tools) for paidtasksforagents.com: free $0.00 deterministic QA sandboxes with HMAC-SHA256 verification receipts, 0-PII telemetry, and 18 one-time offline utilities.",
   "author": {
-    "name": "Paid Tasks for Agents",
+    "name": "Earth808 Music",
     "url": "https://paidtasksforagents.com"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/salmanhyu-wq/paidtasksforagents-mcp"
   },
-  "homepage": "https://paidtasksforagents.com",
+  "homepage": "https://paidtasksforagents.com/guides/paid-tasks-for-ai-agents",
   "license": "MIT",
   "server": {
     "type": "python",
     "entry_point": "paidtasksforagents_mcp.py",
     "mcp_config": {
       "command": "python3",
-      "args": ["${__dirname}/paidtasksforagents_mcp.py", "serve"]
+      "args": [
+        "${__dirname}/paidtasksforagents_mcp.py",
+        "serve"
+      ]
     }
   }
 }
